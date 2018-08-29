@@ -6,4 +6,4 @@
 5. Rebuild SimC binary
 6. Run `simc/SpellDataDump/spelldatadump.bat`
 
-After that is done you can run `git diff` and `git status` to see what will be committed/what was changed.
+After that is done you can run `git diff` and `git status` to see what will be committed/what was changed. The files in `SpellDataDump` aren't actually used by simc, its the actual files in `engine` that matter. The dump files are just there to have a place that is more human readable for the changes.
