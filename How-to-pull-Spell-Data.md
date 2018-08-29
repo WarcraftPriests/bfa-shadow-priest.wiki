@@ -1,0 +1,9 @@
+1. Delete `DBCache.bin` from your World of Warcraft cache folder.
+    - i.e. `World of Warcraft/Cache/ADB/enUS/DBCache.bin`
+2. Launch the game and log in to regenerate `DBCache.bin`
+3. Copy the new `DBCache.bin` into `simc/dbc_extract3/cache/live/`
+4. Run `simc/casc_extract/WinGenerateSpellData.bat`
+5. Rebuild SimC binary
+6. Run `simc/SpellDataDump/spelldatadump.bat`
+
+After that is done you can run `git diff` and `git status` to see what will be committed/what was changed.
